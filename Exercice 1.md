@@ -37,27 +37,27 @@ terminal Linux.
 > _Remplacez ce texte par votre réponse._
 
 **Que réalise la commande mkdir ?**
-    > 💬 **Votre réponse :**
+> 💬 **Votre réponse :**
 >
 > _Remplacez ce texte par votre réponse._
 
 **Quelle différence existe-t-il entre cp et mv ?**
-    > 💬 **Votre réponse :**
+> 💬 **Votre réponse :**
 >
 > _Remplacez ce texte par votre réponse._
 
 **Quelle commande permet de renommer un fichier ?**
-    > 💬 **Votre réponse :**
+> 💬 **Votre réponse :**
 >
 > _Remplacez ce texte par votre réponse._
 
 **À quoi sert la commande rm ?**
-    > 💬 **Votre réponse :**
+> 💬 **Votre réponse :**
 >
 > _Remplacez ce texte par votre réponse.
 
 **Quelle commande permet de supprimer un répertoire vide ?**
-    > 💬 **Votre réponse :**
+> 💬 **Votre réponse :**
 >
 > _Remplacez ce texte par votre réponse._
     
