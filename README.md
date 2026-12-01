@@ -4,6 +4,47 @@
 Ce projet nous aide à parcourir un labyrinthe en utilisant quelques commandes linux comme cd, ls et autres.
 
 -------------------------------------------------------------------------------------------------------
+ ## 🏰 Le Royaume des Commandes Linux
+-------------------------------------------------------------------------------------------------------
+## 📖 Le scénario
+-------------------------------------------------------------------------------------------------------
+Bienvenue dans le royaume de **World**. Depuis plusieurs nuits, un étrange désordre règne au château : des portes autrefois ouvertes sont désormais verrouillées, des manuscrits ont disparu et les passages du donjon sont devenus inaccessibles.
+
+Le grand enchanteur **Merlin** soupçonne qu'un sortilège a bouleversé les **permissions du royaume**. Il a besoin d'un nouvel apprenti pour retrouver les documents perdus, comprendre les protections mises en place et rétablir l'ordre.
+
+Cet apprenti, **c'est vous**.
+
+Mais ici, aucune épée ni baguette magique : votre seul outil est **le terminal Linux**. Chaque salle est un répertoire, chaque parchemin peut être un fichier, et chaque porte fermée représente un défi à résoudre grâce aux commandes et aux droits d'accès.
+
+Votre mission : explorer le royaume, réunir les indices de Merlin et atteindre le sommet du donjon pour lever le sortilège.
+
+## 🗺️ La carte du royaume
+
+```text
+World/
+├── Chateau/
+│   ├── Batiment_principal/
+│   │   ├── Bibliotheque/
+│   │   │   ├── Bureau_de_Merlin/
+│   │   │   │   └── Tiroir/
+│   │   │   ├── Latin_et_autres_langues/
+│   │   │   └── Mathematiques_pour_debutants/
+│   │   └── Salle_du_trone/
+│   ├── Cave/
+│   ├── Donjon/
+│   │   ├── Premier_etage/
+│   │   ├── Deuxieme_etage/
+│   │   └── Haut_donjon/
+│   ├── Entree/
+│   ├── Observatoire/
+│   └── merlin/
+├── Echoppe/
+├── Foret/
+└── Montagne/
+    └── Grotte/
+```
+
+-------------------------------------------------------------------------------------------------------
 🧩 Séquence 1 : Créer votre dépôt à partir du modèle
 -------------------------------------------------------------------------------------------------------
 Objectif : obtenir votre propre copie de l'atelier sur GitHub.
