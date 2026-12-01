@@ -44,9 +44,47 @@ Difficulté : Très facile (~10 minutes, dont 5 d'attente)
 > Pensez à l'**arrêter** quand vous avez fini (menu ☰ en haut à gauche → *Codespaces: Stop Current Codespace*) :
 > votre quota gratuit mensuel est limité.
 
--------------------------------------------------------------------------------------------------------
-🧩 Séquence 3 : 
--------------------------------------------------------------------------------------------------------
-Objectif : obtenir votre propre copie de l'atelier sur GitHub.
-Difficulté : Très facile (~5 minutes)
--------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
+🧩 Séquence 3 : Lancer GameShell et jouer avec les commandes Linux
+---------------------------------------------------------------------------------------------------
+Objectif : démarrer le jeu GameShell dans un conteneur Ubuntu et réaliser vos premières missions.
+Difficulté : Facile (~15 minutes)
+---------------------------------------------------------------------------------------------------
+Vous allez lancer un **conteneur Ubuntu** dans votre Codespace, y installer le jeu **GameShell**, puis le démarrer.
+Chaque ligne ci-dessous se tape dans le **terminal** de votre Codespace, **dans l'ordre**, en attendant la fin de chaque commande avant de passer à la suivante.
+
+1. **Ouvrir un conteneur Ubuntu** (un mini-ordinateur Linux isolé) :
+```bash
+docker container run -ti ubuntu:18.04 bash
+```
+ 
+   ✅ Votre invite de commande change : vous êtes maintenant **dans** le conteneur (vous êtes `root`).
+   
+
+2. **Installer les outils nécessaires** (attendre la fin, c'est un peu long) :
+```bash
+apt-get update && apt-get install -y psmisc nano tree xdotool xinput ldap-utils wget bsdmainutils gcc git python3
+```
+
+3. **Télécharger GameShell** et entrer dans son dossier :
+```bash
+git clone https://github.com/bstocker/gameshell.git && cd gameshell
+```
+
+4. **Décompresser l'archive** du jeu :
+```bash
+tar -xvf GameShell.tgz
+```
+5. **Désactiver la vérification de la mission 17** (elle ne fonctionne pas dans ce laboratoire) :
+```bash
+echo "true" > ./GameShell/missions/17_bg/check.sh
+```
+ 
+6. **Démarrer le jeu** :
+```bash
+./GameShell/start.sh
+```
+ 
+   ✅ Le message d'accueil de GameShell s'affiche : vous pouvez commencer les missions.
+
+   
