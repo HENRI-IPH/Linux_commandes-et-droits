@@ -26,13 +26,40 @@ terminal Linux.
 >
 > _Remplacez ce texte par votre réponse._
 
-7. **Que permet d'afficher la commande pwd ?**
-8. **Quelle commande permet de changer de répertoire ?**
-9. **Que réalise la commande mkdir ?**
-10. **Quelle différence existe-t-il entre cp et mv ?**
-11. **Quelle commande permet de renommer un fichier ?**
-12. **À quoi sert la commande rm ?**
-13. **Quelle commande permet de supprimer un répertoire vide ?**
+**Que permet d'afficher la commande pwd ?**
+   > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse._
+
+**Quelle commande permet de changer de répertoire ?**
+    > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse._
+
+**Que réalise la commande mkdir ?**
+    > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse._
+
+**Quelle différence existe-t-il entre cp et mv ?**
+    > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse._
+
+**Quelle commande permet de renommer un fichier ?**
+    > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse._
+
+**À quoi sert la commande rm ?**
+    > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse.
+
+**Quelle commande permet de supprimer un répertoire vide ?**
+    > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse._
     
 ## Partie B -- Quel sera le résultat ?
 Pour chaque commande, explique ce qu'elle affiche ou réalise.
