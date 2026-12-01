@@ -43,3 +43,10 @@ Difficulté : Très facile (~10 minutes, dont 5 d'attente)
 > 💡 Pour **retrouver** votre Codespace plus tard : bouton **Code** → **Codespaces** → cliquez sur son nom.
 > Pensez à l'**arrêter** quand vous avez fini (menu ☰ en haut à gauche → *Codespaces: Stop Current Codespace*) :
 > votre quota gratuit mensuel est limité.
+
+-------------------------------------------------------------------------------------------------------
+🧩 Séquence 3 : 
+-------------------------------------------------------------------------------------------------------
+Objectif : obtenir votre propre copie de l'atelier sur GitHub.
+Difficulté : Très facile (~5 minutes)
+-------------------------------------------------------------------------------------------------------
