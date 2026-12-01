@@ -7,7 +7,6 @@ Ce projet nous aide à parcourir un labyrinthe en utilisant quelques commandes l
 🧩 Séquence 1 : Créer votre dépôt à partir du modèle
 -------------------------------------------------------------------------------------------------------
 Objectif : obtenir votre propre copie de l'atelier sur GitHub.
-Difficulté : Très facile (~5 minutes)
 -------------------------------------------------------------------------------------------------------
 
 Ce dépôt est un **modèle** (*template*). Vous allez créer **votre propre dépôt** à partir de lui :
@@ -30,7 +29,6 @@ Toutes les séquences suivantes se font **depuis votre dépôt**, pas depuis le 
 🧩 Séquence 2 : Ouvrir votre laboratoire dans Codespaces
 -------------------------------------------------------------------------------------------------------
 Objectif : lancer l'ordinateur en ligne dans lequel vous ferez les exercices.
-Difficulté : Très facile (~10 minutes, dont 5 d'attente)
 -------------------------------------------------------------------------------------------------------
 
 1. Sur **votre** dépôt, cliquez sur le bouton vert **Code** → onglet **Codespaces** →
@@ -48,7 +46,6 @@ Difficulté : Très facile (~10 minutes, dont 5 d'attente)
 🧩 Séquence 3 : Lancer GameShell et jouer avec les commandes Linux
 ---------------------------------------------------------------------------------------------------
 Objectif : démarrer le jeu GameShell dans un conteneur Ubuntu et réaliser vos premières missions.
-Difficulté : Facile (~15 minutes)
 ---------------------------------------------------------------------------------------------------
 Vous allez lancer un **conteneur Ubuntu** dans votre Codespace, y installer le jeu **GameShell**, puis le démarrer.
 Chaque ligne ci-dessous se tape dans le **terminal** de votre Codespace, **dans l'ordre**, en attendant la fin de chaque commande avant de passer à la suivante.
