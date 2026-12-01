@@ -9,18 +9,32 @@ les répertoires
 Consigne : réponds aux questions sans regarder tes notes. Pour les
 questions de résultat, imagine que tu exécutes la commande dans un
 terminal Linux.
-Partie A -- Comprendre les commandes
-1. À quoi sert la commande ls ?
-2. Quelle différence fais-tu entre ls et ls -l ?
-3. À quoi sert l'option -a avec ls ?
-4. Que permet d'afficher la commande pwd ?
-5. Quelle commande permet de changer de répertoire ?
-6. Que réalise la commande mkdir ?
-7. Quelle différence existe-t-il entre cp et mv ?
-8. Quelle commande permet de renommer un fichier ?
-9. À quoi sert la commande rm ?
-10. Quelle commande permet de supprimer un répertoire vide ?
-Partie B -- Quel sera le résultat ?
+## Partie A -- Comprendre les commandes
+
+**À quoi sert la commande ls ?**
+   > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse._
+
+**Quelle différence fais-tu entre ls et ls -l ?**
+   > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse._
+
+**À quoi sert l'option -a avec ls ?**
+   > 💬 **Votre réponse :**
+>
+> _Remplacez ce texte par votre réponse._
+
+7. **Que permet d'afficher la commande pwd ?**
+8. **Quelle commande permet de changer de répertoire ?**
+9. **Que réalise la commande mkdir ?**
+10. **Quelle différence existe-t-il entre cp et mv ?**
+11. **Quelle commande permet de renommer un fichier ?**
+12. **À quoi sert la commande rm ?**
+13. **Quelle commande permet de supprimer un répertoire vide ?**
+    
+## Partie B -- Quel sera le résultat ?
 Pour chaque commande, explique ce qu'elle affiche ou réalise.
 1. ls
 2. ls -l
