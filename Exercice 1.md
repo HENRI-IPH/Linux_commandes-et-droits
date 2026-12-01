@@ -1,1 +1,58 @@
+-------------------------------------------------------------------------------------------------------
+# 🧩 Exercice 1 : Opérations sur le système de fichiers
+-------------------------------------------------------------------------------------------------------
+## Objectif : 
+Vérifier que tu sais naviguer dans Linux et manipuler les fichiers et
+les répertoires
+-------------------------------------------------------------------------------------------------------
 
+Consigne : réponds aux questions sans regarder tes notes. Pour les
+questions de résultat, imagine que tu exécutes la commande dans un
+terminal Linux.
+Partie A -- Comprendre les commandes
+1. À quoi sert la commande ls ?
+2. Quelle différence fais-tu entre ls et ls -l ?
+3. À quoi sert l'option -a avec ls ?
+4. Que permet d'afficher la commande pwd ?
+5. Quelle commande permet de changer de répertoire ?
+6. Que réalise la commande mkdir ?
+7. Quelle différence existe-t-il entre cp et mv ?
+8. Quelle commande permet de renommer un fichier ?
+9. À quoi sert la commande rm ?
+10. Quelle commande permet de supprimer un répertoire vide ?
+Partie B -- Quel sera le résultat ?
+Pour chaque commande, explique ce qu'elle affiche ou réalise.
+1. ls
+2. ls -l
+3. ls -la
+4. pwd
+5. cd /home
+6. mkdir sauvegarde
+7. cp rapport.txt sauvegarde/
+8. mv rapport.txt rapport_old.txt
+9. rm test.txt
+10. rmdir ancien_dossier
+Partie C -- Mise en situation
+On se trouve dans le répertoire /home/prince.
+1. Quelle commande peux-tu utiliser pour afficher le chemin du
+   répertoire actuel ?
+2. Écris la commande permettant de créer un dossier nommé Linux.
+3. Dans Linux, crée trois dossiers : Cours, Exercices et
+   Sauvegardes.
+4. Quelle commande permet de copier notes.txt dans Sauvegardes ?
+5. Quelle commande permet de déplacer notes.txt dans Cours ?
+6. Comment renommer notes.txt en revision.txt ?
+7. Comment supprimer test.txt ?
+8. Comment revenir directement à ton répertoire personnel ?
+Partie D -- Vrai ou faux ?
+1. pwd affiche le contenu du répertoire.
+2. ls -l affiche les informations détaillées des fichiers.
+3. cp déplace un fichier sans conserver l'original.
+4. mv peut servir à renommer un fichier.
+5. rm supprime un fichier.
+Auto-évaluation
+- [ ] Je sais afficher le contenu d'un répertoire.
+- [ ] Je sais reconnaître le résultat de ls -l.
+- [ ] Je sais naviguer avec cd.
+- [ ] Je sais créer un répertoire.
+- [ ] Je sais copier, déplacer, renommer et supprimer un fichier.
