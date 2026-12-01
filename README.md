@@ -38,8 +38,7 @@ Difficulté : Très facile (~10 minutes, dont 5 d'attente)
 2. Un éditeur (Visual Studio Code) s'ouvre dans votre navigateur. **Lors de la toute première ouverture,
    patientez 3 à 5 minutes** : Docker s'installe et le mini-réseau se construit automatiquement
    (vous pouvez suivre l'avancement dans le terminal en bas).
-3. Quand c'est terminé, réalisez l'**[exercice 0 — Prise en main](lab/exercises/00_prise_en_main.md)** :
-   il vous apprend à ouvrir un terminal, démarrer le lab et entrer dans les machines.
+3. Quand c'est terminé, réalisez les **exercices** pour faire un bilan d vos compétences, démarrer le lab et entrer dans les machines.
 
 > 💡 Pour **retrouver** votre Codespace plus tard : bouton **Code** → **Codespaces** → cliquez sur son nom.
 > Pensez à l'**arrêter** quand vous avez fini (menu ☰ en haut à gauche → *Codespaces: Stop Current Codespace*) :
