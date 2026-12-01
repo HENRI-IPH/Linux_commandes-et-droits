@@ -16,7 +16,7 @@ Ce dépôt est un **modèle** (*template*). Vous allez créer **votre propre dé
 2. En haut de cette page, cliquez sur le bouton vert **Use this template** → **Create a new repository**.
 3. Choisissez :
    * **Owner** : votre compte ;
-   * **Repository name** : par exemple `atelier-reseau` ;
+   * **Repository name** : par exemple `commandes linux et autres` ;
    * Visibilité : **Public** (ou *Private* si votre enseignant le demande).
 4. Cliquez sur **Create repository**.
 
