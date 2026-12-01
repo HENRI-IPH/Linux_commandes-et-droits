@@ -61,33 +61,8 @@ terminal Linux.
 >
 > _Remplacez ce texte par votre réponse._
     
-## Partie B -- Quel sera le résultat ?
-Pour chaque commande, explique ce qu'elle affiche ou réalise.
-1. ls
-2. ls -l
-3. ls -la
-4. pwd
-5. cd /home
-6. mkdir sauvegarde
-7. cp rapport.txt sauvegarde/
-8. mv rapport.txt rapport_old.txt
-9. rm test.txt
-10. rmdir ancien_dossier
-    
-## Partie C -- Mise en situation
-On se trouve dans le répertoire /home/prince.
-1. Quelle commande peux-tu utiliser pour afficher le chemin du
-   répertoire actuel ?
-2. Écris la commande permettant de créer un dossier nommé Linux.
-3. Dans Linux, crée trois dossiers : Cours, Exercices et
-   Sauvegardes.
-4. Quelle commande permet de copier notes.txt dans Sauvegardes ?
-5. Quelle commande permet de déplacer notes.txt dans Cours ?
-6. Comment renommer notes.txt en revision.txt ?
-7. Comment supprimer test.txt ?
-8. Comment revenir directement à ton répertoire personnel ?
-   
-## Partie D -- Vrai ou faux ?
+       
+## Partie B -- Vrai ou faux ?
 **pwd affiche le contenu du répertoire.**
 >Vrai ou faux
 >💬 **Votre réponse :** _Remplacez ce texte par votre réponse._
